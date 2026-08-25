@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Wake Up Alarm Clock app icon">
+  <defs>
+    <linearGradient id="wuTile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17202a"/>
+      <stop offset="1" stop-color="#0b0d12"/>
+    </linearGradient>
+    <linearGradient id="wuGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFD76A"/>
+      <stop offset="55%" stop-color="#FFC005"/>
+      <stop offset="1" stop-color="#B8862B"/>
+    </linearGradient>
+    <linearGradient id="wuMint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#56F0D5"/>
+      <stop offset="1" stop-color="#00A385"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#wuTile)"/>
+  <rect x="0.6" y="0.6" width="62.8" height="62.8" rx="14.4" fill="none" stroke="rgba(255,255,255,.10)" stroke-width="1.2"/>
+  <!-- bells -->
+  <path d="M11 15.5c.6-4.2 4-7.1 7.8-6.6" fill="none" stroke="url(#wuGold)" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M53 15.5c-.6-4.2-4-7.1-7.8-6.6" fill="none" stroke="url(#wuGold)" stroke-width="4.4" stroke-linecap="round"/>
+  <!-- feet -->
+  <path d="M17 49.5 13 55.5M47 49.5 51 55.5" stroke="url(#wuGold)" stroke-width="4.4" stroke-linecap="round"/>
+  <!-- clock body -->
+  <circle cx="32" cy="33" r="19.5" fill="none" stroke="url(#wuGold)" stroke-width="4.2"/>
+  <circle cx="32" cy="33" r="15.6" fill="rgba(0,212,170,.07)"/>
+  <!-- hands -->
+  <path d="M32 33 32 22.6" stroke="url(#wuMint)" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M32 33 40.4 38" stroke="url(#wuMint)" stroke-width="3.4" stroke-linecap="round"/>
+  <circle cx="32" cy="33" r="2.4" fill="#56F0D5"/>
+</svg>
